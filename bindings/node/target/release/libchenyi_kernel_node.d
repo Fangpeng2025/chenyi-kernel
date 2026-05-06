@@ -1,0 +1,1 @@
+/home/fangpeng/projects/chenyi-kernel/bindings/node/target/release/libchenyi_kernel_node.so: /home/fangpeng/projects/chenyi-kernel/bindings/node/build.rs /home/fangpeng/projects/chenyi-kernel/bindings/node/src/lib.rs
